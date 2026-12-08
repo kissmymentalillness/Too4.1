@@ -9,10 +9,6 @@ for n in nimi:
         unikaalsed.append(n)
 print(unikaalsed)
 
-
-
-
-
 # #2. Vanused 🎂
 # Koosta vanuste loend ja leia:
 # suurim vanus,
