@@ -24,7 +24,6 @@ keskmine = sum(vanus) / len(vanus)
 print(("Keskmine vanus: {:.2f}".format(keskmine)))
 
 # # 3. Tärnide lintdiagramm ⭐
-
 # # Kasuta loendis olevaid arve ja joonista tärnidest diagramm. Näiteks loendi [18, 19, 32, 41, 52, 12] korral:
 arvud = [18, 19, 32, 41, 52, 12]
 for arv in arvud:
@@ -46,12 +45,8 @@ print(arvud)
 #loend tähtedest: 'a', 'b', 'c', ...
 #loend 'a', 'bb', 'ccc', 'dddd', ...
 
-
 import string
-
 tahed = list(string.ascii_lowercase)
-
 korduvad = [char * i for i, char in enumerate(tahed, start=1)]
-
 print("1. Tähed:", tahed)
 print("2. Korduvad:", korduvad) 
